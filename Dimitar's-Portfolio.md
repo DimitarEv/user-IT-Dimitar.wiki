@@ -15,4 +15,6 @@ Here is my documentation.
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 
+![This is a bird.](https://github.com/DimitarEv/user-IT-Dimitar/blob/main/rufous-5111260_640.jpg)
+
 
