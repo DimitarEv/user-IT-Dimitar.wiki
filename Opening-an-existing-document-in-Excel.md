@@ -1,4 +1,4 @@
-Opening an existing document
+
 ## Task
 ### Summary
 In summary we are going to talk about how to open an existing document in Excel.
