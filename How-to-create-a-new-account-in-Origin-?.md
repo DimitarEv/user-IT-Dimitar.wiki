@@ -8,4 +8,4 @@ Here you can find how to create a new account in Origin.
 
 ***
 
-# ## Summary
+# Summary
