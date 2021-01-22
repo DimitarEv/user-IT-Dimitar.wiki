@@ -5,7 +5,6 @@ Here you can find a guide which it explains step by step how to create a new acc
 # Instructions
 
 ![](https://github.com/DimitarEv/user-IT-Dimitar/blob/main/Origin_graphic.jpg)
-# Table information
 
 #  Concept
 
