@@ -6,14 +6,14 @@ Here you can find a guide which it explains step by step how to create a new acc
 
 ![](https://github.com/DimitarEv/user-IT-Dimitar/blob/main/Origin_graphic.jpg)
 
-#  Concept
+#  What is Origin ? 
 
 ### Summary  
 Origin is a digital distribution platform developed by Electronic Arts for purchasing and playing video games. The platform's software client is available for personal computer and mobile platforms.
 
 Origin contains social features such as profile management, networking with friends with chat and direct game joining along with an in-game overlay, streaming via Twitch and sharing of game library and community integration with networking sites like Facebook, Xbox Live, PlayStation Network, and Nintendo Network. In 2011, Electronic Arts stated that it wanted Origin to match Valve's Steam service, Origin's primary competitor, by adding cloud game saves, auto-patching, achievements, and cross-platform releases. By 2013, Origin had over 50 million registered users.
 
-#  Task
+#  How to create an Origin account ? 
 ### Summary
 Here you are going to learn how to create a new account in Origin.
 ### Prerequisites
@@ -25,5 +25,5 @@ You need to download  the platform Origins before you can create your new accoun
 4. Enjoy ! 
 ### Result
 if you followed the steps correctly you have successfully created a new account in Origin. Now you can buy and play the games of EA company!
-# Reference
+# More information...
 For more information about the platform Origin and the company EA and their games, please visit their website - https://www.origin.com/irl/en-us/store 
