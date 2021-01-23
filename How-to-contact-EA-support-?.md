@@ -24,7 +24,7 @@ Here you are going to learn how to contact EA support.
 6. And finally click "Select Contact" option.
 
 ### Result
-If you followed the steps correctly the support team will contact you as soon as the can.  
+If you followed the steps correctly the support team will contact you as soon as they can.  
 
 # More information...
 For more information about the platform Origin and the company EA and their games, please visit their website - https://www.origin.com/irl/en-us/store 
