@@ -16,14 +16,18 @@ Origin contains social features such as profile management, networking with frie
 #  How to create an Origin account ? 
 ### Summary
 Here you are going to learn how to create a new account in Origin.
+
 ### Prerequisites
 You need to download  the platform Origins before you can create your new account(https://www.origin.com/irl/en-us/store/download). You will need internet connection as well.
+
 ### Steps
 1. First you open the platform Origins
 2. Go to the section "create an account"
 3. Fill the data that is required like (email address, Public ID, password and country)
 4. Enjoy ! 
+
 ### Result
 if you followed the steps correctly you have successfully created a new account in Origin. Now you can buy and play the games of EA company!
+
 # More information...
 For more information about the platform Origin and the company EA and their games, please visit their website - https://www.origin.com/irl/en-us/store 
