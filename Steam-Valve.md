@@ -2,7 +2,8 @@ In this documentation I will show which functionalities of the software Steam I 
 
 ## Functionalities
 
-1. How can you use all the functionalities of Steam(requirements)
+1. How to create a new account in Steam ? 
+1. How can you use all the functionalities of Steam(requirements) ? 
 2. How to sent a friend request ?
 3. How to sent a message to a friend ? 
 4. How to purchase a game ?
